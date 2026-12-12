@@ -1,0 +1,18 @@
+{
+  "$schema": "../schemas/news.schema.json",
+  "schemaVersion": 1,
+  "id": "2026-12-09-classical-algorithms-for-quantum-many-body-systems",
+  "order": 0,
+  "date": "2026-12-09",
+  "publicationIds": [
+    "arxiv-2612-15446"
+  ],
+  "verification": "source-checked",
+  "sources": [
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.15446"
+    }
+  ],
+  "content": "New paper: [Classical algorithms for quantum many-body systems in equilibrium](https://arxiv.org/abs/2612.15446). Subexponential classical algorithms for ground-state energy and fixed-temperature partition functions of extensive-strength local Hamiltonians."
+}

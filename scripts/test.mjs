@@ -229,7 +229,7 @@ test("Research curates themes; Publications retains every paper; home avoids rep
     // Original detailed notes remain in source, and every underlying paper stays on Publications.
     for (const result of direction.results) assert.ok(publications.includes(text(PUBLICATIONS.find(p=>p.id===result.publicationId).title)));
   }
-  assert.doesNotMatch(html, /Classic|data-classic-theme|ink-hero-description|home-biography__research|home-research|home-afterword/);
+  assert.doesNotMatch(html, /\bClassic\b|data-classic-theme|ink-hero-description|home-biography__research|home-research|home-afterword/);
   assert.doesNotMatch(html, /class="profile-menu"|class="profile__description"/);
   assert.equal((html.match(/>Google Scholar<\/a>/g) || []).length, 1);
   assert.equal((html.match(/>GitHub<\/a>/g) || []).length, 1);
