@@ -329,3 +329,7 @@ What I’m working on now goes directly from its heading to two equal topics. Ea
 ## Homepage topic alignment (2026-11-04)
 
 The author requests aligned columns and a little more quantum-side copy. Its single paragraph now also mentions fundamental limits of quantum computation and learning, an existing research interest. Above760px, articles share three content-sized subgrid rows for heading, description and resources; margin20px below headings and16px above links preserve the current rhythm. The fallback is an auto/1fr/auto article grid. No fixed text heights, manual line breaks or spacer elements. Below761px topics use independent auto rows and the existing28px section gap. All three appearances share this stylesheet; body type, links and artwork are unchanged.
+
+## Panoramic publication figure correction (2026-12-13)
+
+The author rejected the equilibrium preprint row's squeezed panoramic image and large blank area below it. `figureLayout: "wide"` keeps that paper's title, authors, venue, summary and Paper action together, then places the original Figure 1 below at natural aspect ratio and up to 1500px wide. The layout is opt-in; other publication rows retain their side-by-side or mobile-stacked figures. Light, Dark and Game use the same content order, with their existing figure backing. The image remains a full-size link. Check the complete row, including the next paper, at desktop and phone sizes rather than inspecting the image alone.

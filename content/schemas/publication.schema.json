@@ -143,6 +143,10 @@
       "enum": ["paper", "slate"],
       "description": "Figure backing. Use slate for transparent figures with light lettering; paper is the default."
     },
+    "figureLayout": {
+      "enum": ["wide"],
+      "description": "Show a panoramic figure below the paper details instead of shrinking it into the side column."
+    },
     "summary": {
       "type": "string",
       "minLength": 1
