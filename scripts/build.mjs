@@ -507,15 +507,14 @@ function publicationsPage() {
             .map((publication) => {
               const figure = publication.figure ? `<a class="pub__figure" data-figure-surface="${publication.figureSurface || "paper"}" href="${escapeHtml(publication.figure)}" target="_blank" rel="noopener noreferrer" aria-label="View figure for ${escapeHtml(publication.title)}"><img src="${escapeHtml(publication.figure)}" alt="Figure from ${escapeHtml(publication.title)}" loading="lazy" decoding="async"></a>` : "";
               const body = `<div class="pub__body">
-            <h3><a href="${safeHref(paperHref(publication))}" target="_blank" rel="noopener noreferrer">${escapeHtml(publication.title)}</a></h3>
+            <h3><a href="${safeHref(paperHref(publication))}" target="_blank" rel="noopener noreferrer">${escapeHtml(publication.title)}</a>${publication.highlight ? '<span class="pub__highlight" role="img" aria-label="Highlighted paper">★</span>' : ""}</h3>
             ${publication.formerTitle ? `<p class="pub__former">Earlier title: ${escapeHtml(publication.formerTitle)}</p>` : ""}
             <p class="pub__authors">${renderInline(publication.authors)}</p>
             <p class="pub__venue">${escapeHtml(venueLine(publication))}</p>
             ${publication.summary ? `<p class="pub__note">${escapeHtml(publication.summary)}</p>` : ""}
             ${publicationLinks(publication)}</div>`;
-              const wideFigure = publication.figureLayout === "wide";
-              return `<li class="pub${publication.selected ? " pub--selected" : ""}${publication.figure ? " pub--illustrated" : ""}${wideFigure ? " pub--figure-wide" : ""}">
-            ${wideFigure ? body + figure : figure + body}
+              return `<li class="pub${publication.selected ? " pub--selected" : ""}${publication.figure ? " pub--illustrated" : ""}">
+            ${figure + body}
           </li>`;
             })
             .join("")}

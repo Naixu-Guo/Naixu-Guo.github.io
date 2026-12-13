@@ -11,9 +11,8 @@
   "category": "preprint",
   "arxiv": "2612.15446",
   "figure": "/assets/research/equilibrium-tensor-networks.svg",
-  "figureLayout": "wide",
+  "highlight": true,
   "summary": "For local Hamiltonians with extensive interaction strength, paired-operator traces and signed tensor crossing give subexponential-time, polynomial-space classical algorithms for ground-state energy at constant extensive error and fixed-temperature partition functions at inverse-polynomial relative error.",
-  "selected": true,
   "verification": "source-checked",
   "sources": [
     {

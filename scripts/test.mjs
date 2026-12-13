@@ -212,9 +212,10 @@ test("Research curates themes; Publications retains every paper; home avoids rep
   assert.equal(paperActions.length, PUBLICATIONS.length);
   assert.doesNotMatch(publications, /class="ink-only pub__figure"|class="pub__note ink-only"/);
   assert.match(publications, /data-figure-surface="slate"[^>]*quantum-harbor-framework/);
-  const widePaper = publications.match(/<li class="pub[^"]*pub--figure-wide">([\s\S]*?)<\/li>/)?.[1];
-  assert.ok(widePaper?.includes("Classical algorithms for quantum many-body systems in equilibrium"));
-  assert.ok(widePaper.indexOf('<div class="pub__body">') < widePaper.indexOf('class="pub__figure"'), "Wide figures follow their paper details");
+  const starredPapers = [...publications.matchAll(/<li class="pub[^"]*">([\s\S]*?)<\/li>/g)].map(match => match[1]).filter(item => item.includes('class="pub__highlight"'));
+  assert.equal(starredPapers.length, 1);
+  assert.match(starredPapers[0], /Classical algorithms for quantum many-body systems in equilibrium/);
+  assert.ok(starredPapers[0].indexOf('class="pub__figure"') < starredPapers[0].indexOf('<div class="pub__body">'), "Highlighted paper keeps the usual figure-first row");
   for (const actions of paperActions) {
     assert.equal((actions.match(/>Paper<\/a>/g) || []).length, 1);
     assert.doesNotMatch(actions, />arXiv<|>Journal<|Figure credit/);

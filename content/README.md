@@ -20,7 +20,7 @@ The desk remains available while its terminal process is running. Stop with Ctrl
 | File | What to edit |
 | --- | --- |
 | `site.json` | Name, biography, affiliation, contact email (`email.local` and `email.domain`), social links and homepage copy |
-| `publications/<id>.json` | One paper or book, its venue, authors, summary, figure and sources. Optional `figureSurface`: `paper` (default) or `slate` for transparent artwork with light lettering; no image inversion. Use `figureLayout: "wide"` for an unusually panoramic figure that should sit below the paper details rather than shrink into a side column |
+| `publications/<id>.json` | One paper or book, its venue, authors, summary, figure and sources. Optional `figureSurface`: `paper` (default) or `slate` for transparent artwork with light lettering; no image inversion. Optional `highlight: true` adds a small star after the title without changing the publication-row layout |
 | `news/<id>.json` | One dated announcement and its sources |
 | `research.json` | Three research directions; short visual introductions and retained detailed notes |
 | `interests.json` | Homepage What I’m working on; `homeTitle` and `homeSummary` provide each topic’s heading and single short paragraph. `perspective` provides the opening long-term outlook on Research. `researchHref` links a topic title to an illustrated Research direction. Optional `community` (`title`, `href`, `text`) presents a community project beneath the two research commitments. Full `description` and hidden topics remain editable drafts in source; they are not repeated on Research |

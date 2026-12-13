@@ -64,10 +64,6 @@
   .pub-year h2 { padding:4px 10px 7px; font-size:28px; transform:rotate(-3deg); }
   .pubs { max-width:none; gap:56px; }
   .pub--illustrated { display:grid; grid-template-columns:minmax(280px,38%) minmax(0,1fr); gap:36px; align-items:start; }
-  .pub--illustrated.pub--figure-wide { display:flex; flex-direction:column; gap:28px; }
-  .pub--figure-wide .pub__body { max-width:82ch; }
-  .pub--figure-wide .pub__figure { width:100%; max-width:1500px; margin:0 auto; }
-  .pub--figure-wide .pub__figure img { max-height:none; }
   .pub__figure { display:flex; align-items:center; justify-content:center; min-width:0; min-height:180px; margin-top:4px; padding:20px; background:#e7e7e3; border:1px solid #666; border-radius:3px; }
   .pub__figure img { width:100%; height:auto; max-height:320px; object-fit:contain; mix-blend-mode:multiply; }
   .pub__figure[data-figure-surface="slate"] { background:#405b70; }
