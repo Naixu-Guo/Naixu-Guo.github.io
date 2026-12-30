@@ -1,0 +1,26 @@
+{
+  "$schema": "../schemas/publication.schema.json",
+  "schemaVersion": 1,
+  "id": "arxiv-2612-47141",
+  "verification": "author-confirmed",
+  "sources": [
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47141"
+    },
+    {
+      "kind": "author",
+      "note": "The authors are listed alphabetically by surname."
+    }
+  ],
+  "title": "Exact multiplicativity under conjugate pairing: QMA(k) parallel repetition, channel norms, and entanglement",
+  "authors": "**Naixu Guo**, Penghui Yao, Haigang Zhou (alphabetical order)",
+  "year": 2026,
+  "category": "preprint",
+  "venue": "arXiv preprint",
+  "short": "arXiv 2026",
+  "arxiv": "2612.47141",
+  "summary": "When each multipartite test is paired with its complex conjugate, the maximum acceptance probability over separable states multiplies exactly across pairs. This yields direct amplification for QMA(k) and resolves conjectures on quantum channel norms and multipartite entanglement.",
+  "order": 0,
+  "figure": "/assets/research/conjugate-pairing.svg"
+}

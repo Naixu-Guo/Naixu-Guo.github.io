@@ -1,0 +1,22 @@
+{
+  "$schema": "../schemas/news.schema.json",
+  "schemaVersion": 1,
+  "id": "2026-12-30-exact-multiplicativity-under-conjugate-pairing",
+  "verification": "author-confirmed",
+  "sources": [
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47141"
+    },
+    {
+      "kind": "author",
+      "note": "Announced on 30 December 2026. The first arXiv submission was on 29 December UTC."
+    }
+  ],
+  "date": "2026-12-30",
+  "content": "New paper: [Exact multiplicativity under conjugate pairing: QMA(k) parallel repetition, channel norms, and entanglement](https://arxiv.org/abs/2612.47141).",
+  "publicationIds": [
+    "arxiv-2612-47141"
+  ],
+  "order": 0
+}
