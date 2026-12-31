@@ -1,0 +1,10 @@
+{
+  "title": "Separate query bounds for the Hamiltonian and the dissipative factor",
+  "attribution": "Yohji Chin, Guo Naixu, Shiro Tamiya, Kaoru Mizuta. Equation (16) of Optimal quantum dissipative linear ordinary differential equation solver (2026).",
+  "source": "https://arxiv.org/pdf/2612.49078v1#page=4",
+  "paper": "https://arxiv.org/abs/2612.49078",
+  "rights": "Reproduced on coauthor Naixu Guo’s website from the authors’ preprint, distributed on arXiv under the arXiv perpetual non-exclusive license.",
+  "modifications": "Equation (16) extracted as a vector graphic from page 4 of the preprint. Surrounding material omitted.",
+  "retrievedAt": "2026-12-31",
+  "sha256": "f213d4121da9be66c7d833f0d4f3807f1783e6f93ab7dc4adf7cd4f34ab43ee4"
+}

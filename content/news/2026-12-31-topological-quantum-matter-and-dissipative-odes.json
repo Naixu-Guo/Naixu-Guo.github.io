@@ -1,0 +1,25 @@
+{
+  "$schema": "../schemas/news.schema.json",
+  "schemaVersion": 1,
+  "id": "2026-12-31-topological-quantum-matter-and-dissipative-odes",
+  "verification": "source-checked",
+  "sources": [
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.49146",
+      "note": "First submitted on 30 December 2026 UTC and announced on 31 December 2026."
+    },
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.49078",
+      "note": "First submitted on 30 December 2026 UTC and announced on 31 December 2026."
+    }
+  ],
+  "date": "2026-12-31",
+  "content": "New papers: [Agentic exploration of topological quantum matter](https://arxiv.org/abs/2612.49146) and [Optimal quantum dissipative linear ordinary differential equation solver](https://arxiv.org/abs/2612.49078).",
+  "publicationIds": [
+    "arxiv-2612-49146",
+    "arxiv-2612-49078"
+  ],
+  "order": 0
+}

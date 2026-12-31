@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/publication.schema.json",
+  "schemaVersion": 1,
+  "id": "arxiv-2612-49078",
+  "verification": "source-checked",
+  "sources": [
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.49078",
+      "note": "The second author appears as Guo Naixu on arXiv. The website uses the name Naixu Guo throughout."
+    }
+  ],
+  "title": "Optimal quantum dissipative linear ordinary differential equation solver",
+  "authors": "Yohji Chin, **Naixu Guo**, Shiro Tamiya, Kaoru Mizuta",
+  "year": 2026,
+  "category": "preprint",
+  "venue": "arXiv preprint",
+  "short": "arXiv 2026",
+  "arxiv": "2612.49078",
+  "summary": "Our quantum solver queries block encodings of the Hamiltonian and the dissipative factor separately, even when the Hamiltonian and dissipation do not commute. At fixed precision, block normalizations and solution norm ratio, the optimal query counts scale as t for the Hamiltonian and √t for the dissipative factor.",
+  "order": 0,
+  "figure": "/assets/research/dissipative-ode-queries.svg"
+}

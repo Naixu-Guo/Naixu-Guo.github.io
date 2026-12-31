@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/publication.schema.json",
+  "schemaVersion": 1,
+  "id": "arxiv-2612-49146",
+  "verification": "source-checked",
+  "sources": [
+    {
+      "kind": "arxiv",
+      "url": "https://arxiv.org/abs/2612.49146"
+    },
+    {
+      "kind": "web",
+      "url": "https://github.com/TanTsiChen/autoTQFT",
+      "note": "The code availability statement and reference 19 identify this public repository for autoTQFT."
+    }
+  ],
+  "title": "Agentic exploration of topological quantum matter",
+  "authors": "Qicheng Tang, Liangdong Hu, **Naixu Guo**, Wei Zhu, Jiaqi Cai",
+  "year": 2026,
+  "category": "preprint",
+  "venue": "arXiv preprint",
+  "short": "arXiv 2026",
+  "arxiv": "2612.49146",
+  "summary": "We used autoTQFT to solve an open categorification problem. In the resulting topological orders, every non-Abelian anyon type supports universal qutrit computation by braiding. Finite-size simulations also point to a bilayer spin model as a candidate for chiral Fibonacci order.",
+  "order": 0,
+  "figure": "/assets/research/autotqft-framework.svg",
+  "code": "https://github.com/TanTsiChen/autoTQFT"
+}
